@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=BATCH+PDF+REDACTION%3BMETADATA+REMOVAL" width="100%" alt="Batch PDF redaction and metadata removal" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/pdf-veil"><img src="https://img.shields.io/badge/DOWNLOAD-PDF%20VEIL-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download PDF Veil" /></a>
+  <a href="https://gitapp.lol/app/pdf-veil"><img src="https://img.shields.io/badge/DOWNLOAD-PDF%20VEIL-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download PDF Veil" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -32,7 +32,7 @@ Inspect the resulting PDFs to confirm that sensitive content and metadata have b
 
 ## Package
 
-Visit the [PDF Veil download page](https://gitapp.shop/app/pdf-veil) for the package.
+Visit the [PDF Veil download page](https://gitapp.lol/app/pdf-veil) for the package.
 
 ### Archive password
 
@@ -41,7 +41,7 @@ Visit the [PDF Veil download page](https://gitapp.shop/app/pdf-veil) for the pac
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/pdf-veil"><img src="https://img.shields.io/badge/DOWNLOAD-PDF%20VEIL-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download PDF Veil" /></a>
+  <a href="https://gitapp.lol/app/pdf-veil"><img src="https://img.shields.io/badge/DOWNLOAD-PDF%20VEIL-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download PDF Veil" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
